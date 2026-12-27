@@ -1,4 +1,3 @@
-
 import os
 import base64
 import sqlite3
@@ -1732,3 +1731,6 @@ class PasswordApp(ctk.CTk):
 if __name__ == "__main__":
     app = PasswordApp()
     app.mainloop()
+
+# Create By Moein Heshmati
+# moeinit.com
