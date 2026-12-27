@@ -125,9 +125,6 @@ python-bidi
 
 ## 📸 Screenshots
 
-
-## 📸 تصاویر برنامه
-
 In This Part You Can See The Picture Of Program
 
 <div align="center">
