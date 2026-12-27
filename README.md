@@ -129,16 +129,16 @@ In This Part You Can See The Picture Of Program
 
 <div align="center">
 
-### تصویر اول
+### Picture 1
 <img src="1.png" width="85%" alt="MOEINIT Password Manager Screenshot 1">
 
-### تصویر دوم
+### Picture 2
 <img src="2.png" width="85%" alt="MOEINIT Password Manager Screenshot 2">
 
-### تصویر سوم
+### Picture 3
 <img src="3.png" width="85%" alt="MOEINIT Password Manager Screenshot 3">
 
-### تصویر چهارم
+### Picture 4 
 <img src="4.png" width="85%" alt="MOEINIT Password Manager Screenshot 4">
 
 </div>
